@@ -48,3 +48,11 @@ An AI-powered learning platform built using Python and Streamlit to make learnin
 Khatija Begum
 
 GitHub: https://github.com/khatijabegum21
+
+
+## 🌐 Live Demo
+
+🚀 **Try Learnify AI here:**
+
+https://khatijabegum21-2f2mqkrypse6ycuyx5jvnb.streamlit.app/
+
